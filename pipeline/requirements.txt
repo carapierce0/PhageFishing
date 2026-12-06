@@ -1,0 +1,9 @@
+# The pipeline itself. Install into the conda environment that has kaptive,
+# pyrodigal, defense-finder, mash and fastANI.
+numpy>=1.24
+pandas>=2.0
+
+# Only needed to score an isolate that is not already in strains.csv
+# (ESM-2 embedding of its K-locus proteins):
+#   torch>=2.0
+#   fair-esm>=2.0

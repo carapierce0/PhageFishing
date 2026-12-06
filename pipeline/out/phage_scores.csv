@@ -1,0 +1,168 @@
+phage_id,tier,evidence,detail,common_score,safety_flags,depolymerase_count,depolymerase_confirmed,anti_defence_genes,lysed_k_types,lysed_strains,genus,family,rbp_group
+Roth01,2a,measured,lysis,80.0,SCREEN_CAUTION,1,False,acb1;acb2;alt,KL1;KL10;KL105;KL106;KL107;KL112;KL12;KL124;KL127;KL22;KL24;KL5;KL53;KL61;KL68,164125A;164413U_2;CFI_108_OXA181,Jiaodavirus,Straboviridae,RBPGRP_097
+Roth16,2a,measured,lysis,80.0,SCREEN_CAUTION,0,False,acb1;acb2;alt,KL1;KL10;KL106;KL107;KL12;KL124;KL125;KL22;KL24;KL5;KL53;KL61;KL68,164125A;2609,Jiaodavirus,Straboviridae,RBPGRP_102
+Roth17,2a,measured,lysis,80.0,SCREEN_CAUTION,0,False,acb1;acb2;alt,KL1;KL10;KL106;KL107;KL12;KL124;KL125;KL22;KL24;KL53;KL61;KL68,164125A;164413U_2;2609,Jiaodavirus,Straboviridae,RBPGRP_103
+Roth20,2a,measured,lysis,80.0,SCREEN_CAUTION,0,False,acb1;acb2;alt,KL10;KL105;KL106;KL107;KL125;KL2;KL22;KL53;KL68,164125A;2609;NCTC_7427,Jiaodavirus,Straboviridae,RBPGRP_104
+Roth21,2a,measured,lysis,80.0,SCREEN_CAUTION,0,False,acb1;acb2;alt,KL1;KL10;KL106;KL107;KL12;KL124;KL125;KL22;KL24;KL53;KL61;KL68,164125A;164413U_2;2609,Jiaodavirus,Straboviridae,RBPGRP_103
+Roth22,2a,measured,lysis,80.0,SCREEN_CAUTION,2,False,acb1;acb2;dam,KL1;KL10;KL105;KL112;KL113;KL12;KL124;KL125;KL127;KL2;KL22;KL24;KL27;KL28;KL5;KL61;KL68;KL81,164125A;164413U_2;18;NCTC_7427,Slopekvirus,Straboviridae,RBPGRP_105
+Roth23,2a,measured,lysis,80.0,SCREEN_CAUTION,2,False,acb1;acb2;dam,KL1;KL10;KL105;KL112;KL113;KL12;KL124;KL125;KL127;KL2;KL22;KL24;KL27;KL28;KL5;KL61;KL68,164125A;164413U_2;18;NCTC_7427,Slopekvirus,Straboviridae,RBPGRP_105
+Roth26,2a,measured,lysis,80.0,SCREEN_CAUTION,2,False,acb1;acb2;dam,KL1;KL10;KL105;KL112;KL113;KL116;KL12;KL124;KL125;KL127;KL2;KL22;KL24;KL27;KL28;KL5;KL61;KL68;KL81,164125A;164413U_2;CFI_134_NDM-1;NCTC_7427,Slopekvirus,Straboviridae,RBPGRP_105
+Roth27,2a,measured,lysis,80.0,SCREEN_CAUTION,2,False,acb1;acb2;dam,KL1;KL10;KL105;KL112;KL113;KL116;KL12;KL124;KL125;KL127;KL2;KL22;KL24;KL27;KL28;KL5;KL61;KL68;KL81,164125A;164413U_2;CFI_134_NDM-1;NCTC_7427,Slopekvirus,Straboviridae,RBPGRP_105
+Roth34,2a,measured,lysis,80.0,SCREEN_CAUTION,1,False,acb1;acb2;alt,KL10;KL106;KL107;KL12;KL124;KL22;KL24;KL5;KL53;KL61;KL68,164125A;NCTC_13368,Jiaodavirus,Straboviridae,RBPGRP_097
+Roth41,2a,measured,lysis,80.0,SCREEN_CAUTION,2,False,acb1;acb2;dam,KL1;KL10;KL105;KL112;KL113;KL116;KL12;KL124;KL125;KL127;KL2;KL22;KL24;KL27;KL28;KL61;KL68;KL81,164125A;164413U_2;NCTC_7427,Slopekvirus,Straboviridae,RBPGRP_105
+Roth51,2a,measured,lysis,80.0,SCREEN_CAUTION,1,False,acb1;acb2;alt,KL105;KL106;KL112;KL124;KL22;KL24;KL46;KL5;KL53;KL61;KL68,164125A;164413U_2;NCTC_13368,Jiaodavirus,Straboviridae,RBPGRP_097
+Roth66,2a,measured,lysis,80.0,SCREEN_CAUTION,1,False,acb1;acb2;alt,KL1;KL10;KL105;KL106;KL107;KL112;KL12;KL124;KL127;KL22;KL24;KL46;KL5;KL53;KL61;KL68,164125A;164413U_2;NCTC_13438,Jiaodavirus,Straboviridae,RBPGRP_097
+Roth68,2a,measured,lysis,80.0,SCREEN_CAUTION,1,False,acb1;acb2;alt,KL10;KL105;KL106;KL107;KL112;KL12;KL124;KL127;KL22;KL24;KL5;KL53;KL61;KL68,164125A;164413U_2;NCTC_13438,Jiaodavirus,Straboviridae,RBPGRP_097
+Roth77,2a,measured,lysis,80.0,SCREEN_CAUTION,1,False,acb1;acb2;alt,KL10;KL105;KL106;KL107;KL124;KL2;KL22;KL24;KL61;KL68,164125A;CFI_131-KPC-2,Jiaodavirus,Straboviridae,RBPGRP_098
+Roth78,2a,measured,lysis,80.0,SCREEN_CAUTION,0,False,acb1;acb2;alt,KL10;KL105;KL106;KL107;KL124;KL2;KL22;KL24;KL68,164125A;CFI_131-KPC-2,Jiaodavirus,Straboviridae,RBPGRP_115
+Roth79,2a,measured,lysis,80.0,SCREEN_CAUTION,1,False,acb1;acb2;alt,KL10;KL106;KL107;KL112;KL12;KL124;KL127;KL22;KL24;KL5;KL53;KL68,164125A;164413U_2;CFI_131-KPC-2,Jiaodavirus,Straboviridae,RBPGRP_097
+Roth80,2a,measured,lysis,80.0,SCREEN_CAUTION,1,False,acb1;acb2;alt,KL1;KL10;KL105;KL106;KL107;KL112;KL12;KL124;KL127;KL22;KL24;KL5;KL53;KL68,164125A;164413U_2;CFI_131-KPC-2,Jiaodavirus,Straboviridae,RBPGRP_097
+ERR4557155,3,predicted,"p=0.987, tier1 base 80",58.7,SCREEN_CAUTION;TEMPERATE,0,False,acb1;acb2;alt,,,,Myoviridae,RBPGRP_035
+ERR4557150,3,predicted,"p=0.979, tier1 base 80",57.9,SCREEN_CAUTION,1,False,acb1;acb2;dam,,,Slopekvirus,Myoviridae,RBPGRP_032
+ERR4557154,3,predicted,"p=0.979, tier1 base 80",57.9,SCREEN_CAUTION;TEMPERATE,1,False,acb1;acb2;dam,,,Slopekvirus,Myoviridae,RBPGRP_034
+ERR4557147,3,predicted,"p=0.966, tier1 base 80",56.6,SCREEN_CAUTION;TEMPERATE,0,False,acb1;acb2;alt;dam;ipii,,,Jiaodavirus,Myoviridae,RBPGRP_031
+ERR4557151,3,predicted,"p=0.964, tier1 base 80",56.4,SCREEN_CAUTION;TEMPERATE,1,False,acb1;acb2;dam,,,Slopekvirus,Myoviridae,RBPGRP_033
+ERR4557153,3,predicted,"p=0.964, tier1 base 80",56.4,SCREEN_CAUTION;TEMPERATE,1,False,acb1;acb2;dam,,,Slopekvirus,Myoviridae,RBPGRP_033
+Roth04,2a,measured,undetermined,30.0,SCREEN_CAUTION,1,False,acb1;acb2;alt,KL10;KL105;KL106;KL107;KL2;KL22;KL24;KL61;KL68,CFI_108_OXA181;KLEB5,Jiaodavirus,Straboviridae,RBPGRP_098
+Roth76,2a,measured,undetermined,30.0,SCREEN_CAUTION,1,False,acb1;acb2;alt,KL10;KL106;KL107;KL112;KL12;KL124;KL127;KL22;KL24;KL53;KL61;KL68,164125A;164413U_2;CFI_131-KPC-2,Jiaodavirus,Straboviridae,RBPGRP_097
+S8c,3,predicted,"p=0.512, tier1 base 70",1.2,SCREEN_CAUTION,0,True,,KL10;KL13;KL134;KL14;KL146;KL158;KL30;KL31;KL36;KL39;KL46;KL63;KL64;KL7,,Unclassified*,Siphoviridae,RBPGRP_132
+A1a,3,predicted,"p=0.012, tier1 base 100",0.0,,2,True,,KL151,,Drulisvirus,Autographiviridae,RBPGRP_001
+A1b,3,predicted,"p=0.012, tier1 base 90",0.0,,2,True,,,,Drulisvirus,Autographiviridae,RBPGRP_002
+A1c,3,predicted,"p=0.022, tier1 base 75",0.0,SCREEN_CAUTION,2,True,,KL1,,Drulisvirus,Autographiviridae,RBPGRP_003
+A1d,3,predicted,"p=0.040, tier1 base 75",0.0,SCREEN_CAUTION,2,True,,KL20,,Drulisvirus,Autographiviridae,RBPGRP_004
+A1e,3,predicted,"p=0.002, tier1 base 75",0.0,SCREEN_CAUTION,2,True,,,,Drulisvirus,Autographiviridae,RBPGRP_005
+A1f,3,predicted,"p=0.002, tier1 base 95",0.0,,2,True,,,,Drulisvirus,Autographiviridae,RBPGRP_005
+A1g,3,predicted,"p=0.053, tier1 base 80",0.0,SCREEN_CAUTION,2,True,,KL16,,Drulisvirus,Autographiviridae,RBPGRP_006
+A1h,3,predicted,"p=0.135, tier1 base 95",0.0,,3,True,,KL13;KL2,,Drulisvirus,Autographiviridae,RBPGRP_007
+A1i,3,predicted,"p=0.012, tier1 base 80",0.0,SCREEN_CAUTION,3,True,,KL126,,Drulisvirus,Autographiviridae,RBPGRP_008
+NC_029099,3,predicted,"p=0.005, tier1 base 95",0.0,,2,False,,,,Webervirus,Drexlerviridae,RBPGRP_094
+P4a,3,predicted,"p=0.005, tier1 base 70",0.0,SCREEN_CAUTION,2,True,tad2_acriia7,KL140,,Gamaleyavirus,Podoviridae,RBPGRP_095
+P4b,3,predicted,"p=0.006, tier1 base 80",0.0,SCREEN_CAUTION,2,True,tad2_acriia7,KL140,,Gamaleyavirus,Podoviridae,RBPGRP_096
+Roth08,2a,measured,no_lysis,0.0,SCREEN_CAUTION,1,False,,KL105;KL106;KL112;KL13;KL22;KL24;KL3;KL61,164125A;MDRT1;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_099
+Roth09,2a,measured,no_lysis,0.0,SCREEN_CAUTION,1,False,stp,KL105;KL106;KL112;KL2;KL22;KL24;KL3;KL61,164125A;MDRT1;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_100
+Roth10,2a,measured,no_lysis,0.0,SCREEN_CAUTION,1,False,stp,KL105;KL106;KL112;KL13;KL2;KL22;KL24;KL3;KL61,164125A;MDRT1;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_101
+A1j,3,predicted,"p=0.024, tier1 base 80",0.0,SCREEN_CAUTION,3,True,,KL126,,Drulisvirus,Autographiviridae,RBPGRP_009
+Roth19,2a,measured,no_lysis,0.0,SCREEN_CAUTION,0,False,acb1;acb2;alt,KL10;KL125;KL2;KL22;KL53,2609;KLEB5,Jiaodavirus,Straboviridae,RBPGRP_104
+Roth24,2a,measured,no_lysis,0.0,SCREEN_CAUTION,2,False,,KL105;KL106;KL112;KL116;KL2;KL24;KL3;KL61,18;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_106
+Roth30,2a,measured,no_lysis,0.0,SCREEN_CAUTION,2,False,,KL105;KL106;KL112;KL116;KL2;KL24;KL3;KL61,CFI_014_VIM4;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_106
+Roth32,2a,measured,no_lysis,0.0,,2,True,,KL1;KL105,M6,Gajwadongvirus,unclassified,RBPGRP_107
+A1k,3,predicted,"p=0.002, tier1 base 80",0.0,SCREEN_CAUTION,2,True,,KL37,,Drulisvirus,Autographiviridae,RBPGRP_010
+Roth37,2a,measured,no_lysis,0.0,,1,False,,KL106;KL112;KL125;KL61,NCTC_7427,Sugarlandvirus,Demerecviridae,RBPGRP_108
+Roth39,2a,measured,no_lysis,0.0,,1,False,,KL105;KL106;KL112;KL125;KL24;KL61,NCTC_7427,Sugarlandvirus,Demerecviridae,RBPGRP_109
+Roth42,2a,measured,no_lysis,0.0,SCREEN_CAUTION,2,False,,KL105;KL106;KL112;KL116;KL2;KL22;KL24;KL3;KL61,164125A;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_110
+Roth44,2a,measured,no_lysis,0.0,SCREEN_EXCLUDE,1,False,stp,KL105;KL106;KL112;KL24,164125A;18;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_111
+Roth47,2a,measured,no_lysis,0.0,,1,False,stp,KL105;KL106;KL112;KL2;KL22;KL24;KL28;KL3;KL61,164125A;CFI_134_NDM-1;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_112
+Roth49,2a,measured,no_lysis,0.0,SCREEN_CAUTION,1,False,,KL106;KL125;KL24;KL61,CFI_014_VIM4;NCTC_7427,Sugarlandvirus,Demerecviridae,RBPGRP_108
+Roth50,2a,measured,no_lysis,0.0,SCREEN_CAUTION,1,False,,KL106;KL125;KL24;KL61,CFI_014_VIM4;NCTC_7427,Sugarlandvirus,Demerecviridae,RBPGRP_108
+A1l,3,predicted,"p=0.007, tier1 base 80",0.0,SCREEN_CAUTION,2,True,,KL37,,Drulisvirus,Autographiviridae,RBPGRP_011
+Roth61,2a,measured,no_lysis,0.0,SCREEN_CAUTION,1,False,stp,KL105;KL106;KL2;KL22;KL24;KL3;KL61,164125A;CFI_014_VIM4;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_113
+Roth67,2a,measured,undetermined,0.0,SCREEN_EXCLUDE,1,False,acb1;acb2;alt,KL105;KL106;KL107;KL124;KL2;KL22;KL24;KL61;KL68,164125A;NCTC_13438,Jiaodavirus,Straboviridae,RBPGRP_098
+Roth71,2a,measured,no_lysis,0.0,SCREEN_CAUTION,1,False,stp,KL105;KL106;KL2;KL22;KL24;KL3;KL46;KL61,51851;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_101
+Roth72,2a,measured,no_lysis,0.0,,1,False,stp,KL105;KL106;KL112;KL2;KL22;KL24;KL3;KL61,164125A;51851;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_114
+Roth74,2a,measured,no_lysis,0.0,,2,False,,KL105;KL106;KL112;KL116;KL2;KL24;KL3;KL61,51851;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_106
+Roth75,2a,measured,no_lysis,0.0,SCREEN_CAUTION,2,False,,KL105;KL106;KL112;KL116;KL2;KL24;KL3;KL61,51851;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_106
+A1m,3,predicted,"p=0.003, tier1 base 80",0.0,SCREEN_CAUTION,2,True,,KL37,,Drulisvirus,Autographiviridae,RBPGRP_012
+Roth83,2a,measured,no_lysis,0.0,SCREEN_REVIEW,1,False,stp,KL105;KL106;KL112;KL2;KL22;KL24;KL3;KL61;KL68,164125A;51851;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_101
+Roth84,2a,measured,no_lysis,0.0,SCREEN_CAUTION,1,False,stp,KL105;KL106;KL112;KL2;KL22;KL24;KL3;KL61,164125A;51851;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_101
+Roth85,2a,measured,no_lysis,0.0,SCREEN_CAUTION,1,False,stp,KL105;KL106;KL112;KL2;KL22;KL24;KL3;KL61,164125A;51851;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_116
+Roth87,2a,measured,no_lysis,0.0,SCREEN_CAUTION,2,False,,KL105;KL106;KL112;KL116;KL2;KL22;KL24;KL3;KL61,51851;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_106
+Roth88,2a,measured,lysis,0.0,SCREEN_EXCLUDE,2,False,acb1;acb2;dam,KL1;KL10;KL105;KL112;KL113;KL12;KL124;KL125;KL127;KL2;KL22;KL24;KL27;KL28;KL46;KL5;KL61;KL68,164125A;164413U_2;NCTC 13443;NCTC_7427,Slopekvirus,Straboviridae,RBPGRP_105
+Roth90,2a,measured,lysis,0.0,SCREEN_EXCLUDE,2,False,acb1;acb2;dam,KL1;KL10;KL105;KL112;KL12;KL124;KL125;KL127;KL2;KL22;KL24;KL27;KL28;KL5;KL61;KL68,164125A;164413U_2;KPUK04a;NCTC_7427,Slopekvirus,Straboviridae,RBPGRP_105
+Roth93,2a,measured,no_lysis,0.0,SCREEN_CAUTION,1,False,stp,KL105;KL106;KL112;KL113;KL2;KL22;KL24;KL3;KL61,164125A;CFI_001_VIM1;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_117
+A1n,3,predicted,"p=0.002, tier1 base 80",0.0,SCREEN_CAUTION,2,True,,KL37,,Drulisvirus,Autographiviridae,RBPGRP_013
+Roth96,2a,measured,no_lysis,0.0,SCREEN_CAUTION,1,False,stp,KL105;KL106;KL112;KL2;KL22;KL24;KL3;KL61,164125A;CFI_001_VIM1;NCTC_7427,Webervirus,Drexlerviridae,RBPGRP_114
+RothD,2a,measured,no_lysis,0.0,INTEGRASE;SCREEN_EXCLUDE;TEMPERATE,1,False,,KL21;KL4,80528;L0240,Nakavirus,Felixviridae,
+RothG,2a,measured,no_lysis,0.0,SCREEN_CAUTION,2,True,,KL21;KL4,L0240;RSUH15,Drulisvirus,Autoscriptoviridae,RBPGRP_118
+RothI,2a,measured,no_lysis,0.0,,2,True,,KL21;KL4,L0240;RSUH15,Drulisvirus,Autoscriptoviridae,RBPGRP_119
+RothJ,2a,measured,no_lysis,0.0,SCREEN_CAUTION,2,True,,KL21,L0240;RSUH15,Drulisvirus,Autoscriptoviridae,RBPGRP_120
+S10a,3,predicted,"p=0.271, tier1 base 70",0.0,SCREEN_CAUTION,1,True,tad2_acriia7,KL24;KL25,,Sashavirus/Nonanavirus,Siphoviridae,RBPGRP_121
+S11a,3,predicted,"p=0.161, tier1 base 75",0.0,SCREEN_CAUTION,1,True,tad2_acriia7,KL24;KL25,,Unclassified*,Siphoviridae,RBPGRP_122
+S13a,3,predicted,"p=0.006, tier1 base 75",0.0,SCREEN_CAUTION,1,True,,KL102;KL149,,Roufvirus,Siphoviridae,RBPGRP_123
+S13b,3,predicted,"p=0.022, tier1 base 75",0.0,SCREEN_CAUTION,1,True,,,,Roufvirus,Siphoviridae,RBPGRP_124
+S13c,3,predicted,"p=0.007, tier1 base 75",0.0,SCREEN_CAUTION,1,True,lar;tad2_acriia7,KL102;KL149,,Roufvirus,Siphoviridae,RBPGRP_125
+A1o,3,predicted,"p=0.002, tier1 base 80",0.0,SCREEN_CAUTION,2,True,,KL37,,Drulisvirus,Autographiviridae,RBPGRP_014
+S13d,3,predicted,"p=0.025, tier1 base 75",0.0,SCREEN_CAUTION,1,True,,KL14,,Roufvirus,Siphoviridae,RBPGRP_126
+S13e,3,predicted,"p=0.003, tier1 base 80",0.0,SCREEN_CAUTION,1,True,,,,Roufvirus,Siphoviridae,RBPGRP_127
+S13f,3,predicted,"p=0.018, tier1 base 80",0.0,SCREEN_CAUTION,2,True,,KL151;KL62,,Roufvirus,Siphoviridae,RBPGRP_128
+S6a,3,predicted,"p=0.006, tier1 base 60",0.0,SCREEN_CAUTION,0,True,,KL151,,Unclassified*,Siphoviridae,RBPGRP_129
+S8a,3,predicted,"p=0.043, tier1 base 75",0.0,SCREEN_CAUTION,0,True,,KL13;KL20;KL3;KL30;KL46,,Unclassified*,Siphoviridae,RBPGRP_130
+S8b,3,predicted,"p=0.485, tier1 base 70",0.0,SCREEN_CAUTION,0,True,,KL134;KL136;KL14;KL146;KL151;KL39;KL63;KL64;KL81,,Unclassified*,Siphoviridae,RBPGRP_131
+S9a,3,predicted,"p=0.053, tier1 base 70",0.0,SCREEN_CAUTION,0,True,,KL1;KL102;KL149;KL39,,Yonseivirus,Siphoviridae,RBPGRP_133
+A1p,3,predicted,"p=0.003, tier1 base 80",0.0,SCREEN_CAUTION,2,True,,KL37,,Drulisvirus,Autographiviridae,RBPGRP_015
+A1q,3,predicted,"p=0.010, tier1 base 80",0.0,SCREEN_CAUTION,3,True,,KL37,,Drulisvirus,Autographiviridae,RBPGRP_016
+A1r,3,predicted,"p=0.003, tier1 base 95",0.0,,2,True,,KL37,,Drulisvirus,Autographiviridae,RBPGRP_017
+A2a,3,predicted,"p=0.008, tier1 base 95",0.0,,2,True,,KL126,,Unclassified*,Autographiviridae,RBPGRP_018
+A2a_b,3,predicted,"p=0.007, tier1 base 80",0.0,SCREEN_CAUTION,2,True,,KL126,,Unclassified*,Autographiviridae,RBPGRP_019
+A2b,3,predicted,"p=0.009, tier1 base 80",0.0,SCREEN_CAUTION,2,True,,KL126,,Unclassified*,Autographiviridae,RBPGRP_020
+A3a,3,predicted,"p=0.002, tier1 base 80",0.0,SCREEN_CAUTION,2,True,gp4.5,,,Przondovirus,Autographiviridae,RBPGRP_021
+A3b,3,predicted,"p=0.006, tier1 base 80",0.0,SCREEN_CAUTION,2,True,gp4.5;samase,KL30,,Przondovirus,Autographiviridae,RBPGRP_022
+A3c,3,predicted,"p=0.009, tier1 base 80",0.0,SCREEN_CAUTION,3,True,gp4.5;ocr,,,Przondovirus,Autographiviridae,RBPGRP_023
+A3d,3,predicted,"p=0.014, tier1 base 75",0.0,SCREEN_CAUTION,3,True,gp4.5;ocr,KL134,,Przondovirus,Autographiviridae,RBPGRP_024
+AB716666,3,predicted,"p=0.019, tier1 base 95",0.0,,2,False,,,,Drulisvirus,Autographiviridae,RBPGRP_025
+AB797215,3,predicted,"p=0.008, tier1 base 95",0.0,,4,False,NARP1,,,Taipeivirus,Ackermannviridae,RBPGRP_026
+AB897757,3,predicted,"p=0.015, tier1 base 95",0.0,,11,False,NARP2,,,Alcyoneusvirus,Myoviridae,RBPGRP_027
+D7a,3,predicted,"p=0.002, tier1 base 80",0.0,SCREEN_CAUTION,1,True,stp,,,Webervirus,Drexlerviridae,RBPGRP_028
+D7b,3,predicted,"p=0.010, tier1 base 100",0.0,,1,True,stp,KL122;KL140,,Webervirus,Drexlerviridae,RBPGRP_029
+D7c,3,predicted,"p=0.001, tier1 base 100",0.0,,1,True,stp,,,Webervirus,Drexlerviridae,RBPGRP_030
+ERR4557157,3,predicted,"p=0.021, tier1 base 70",0.0,SCREEN_CAUTION,2,False,,,,Drulisvirus,Autographiviridae,RBPGRP_036
+ERR4557158,3,predicted,"p=0.033, tier1 base 70",0.0,SCREEN_CAUTION,2,False,,,,Drulisvirus,Autographiviridae,RBPGRP_037
+ERR4557159,3,predicted,"p=0.022, tier1 base 70",0.0,SCREEN_CAUTION,2,False,,,,Drulisvirus,Autographiviridae,RBPGRP_038
+ERR4557160,3,predicted,"p=0.080, tier1 base 80",0.0,SCREEN_CAUTION,1,False,,,,Sugarlandvirus,Demerecviridae,RBPGRP_039
+ERR4557162,3,predicted,"p=0.012, tier1 base 70",0.0,SCREEN_CAUTION;TEMPERATE,1,False,,,,,Siphoviridae,RBPGRP_040
+ERR4557163,3,predicted,"p=0.175, tier1 base 80",0.0,SCREEN_CAUTION,2,False,,,,Sugarlandvirus,Demerecviridae,RBPGRP_041
+ERR4557164,3,predicted,"p=0.175, tier1 base 80",0.0,SCREEN_CAUTION,2,False,,,,Sugarlandvirus,Demerecviridae,RBPGRP_041
+ERR4557165,3,predicted,"p=0.011, tier1 base 75",0.0,SCREEN_CAUTION;TEMPERATE,1,False,,,,Nonagvirus,Siphoviridae,RBPGRP_042
+ERR4557167,3,predicted,"p=0.175, tier1 base 80",0.0,SCREEN_CAUTION,2,False,,,,Sugarlandvirus,Demerecviridae,RBPGRP_041
+ERR4557168,3,predicted,"p=0.012, tier1 base 70",0.0,SCREEN_CAUTION;TEMPERATE,1,False,,,,Nonagvirus,Siphoviridae,RBPGRP_040
+ERR4557169,3,predicted,"p=0.071, tier1 base 80",0.0,SCREEN_CAUTION,1,False,,,,Sugarlandvirus,Demerecviridae,RBPGRP_043
+ERR4557170,3,predicted,"p=0.012, tier1 base 100",0.0,SCREEN_REVIEW,4,False,NARP1,,,Taipeivirus,Ackermannviridae,RBPGRP_044
+ERR4557173,3,predicted,"p=0.019, tier1 base 80",0.0,SCREEN_CAUTION,4,False,NARP1,,,Taipeivirus,Ackermannviridae,RBPGRP_045
+ERR4557174,3,predicted,"p=0.135, tier1 base 80",0.0,SCREEN_CAUTION,2,False,,,,unclassified,Drexlerviridae,RBPGRP_046
+ERR4557175,3,predicted,"p=0.012, tier1 base 80",0.0,SCREEN_CAUTION,4,False,NARP1,,,Taipeivirus,Ackermannviridae,RBPGRP_044
+HG994092,3,predicted,"p=0.016, tier1 base 90",0.0,,2,False,gp4.5;samase,,,Przondovirus,Autographiviridae,RBPGRP_047
+KR262148,3,predicted,"p=0.005, tier1 base 95",0.0,,1,False,stp,,,Webervirus,Drexlerviridae,RBPGRP_048
+KU183006,3,predicted,"p=0.011, tier1 base 95",0.0,,3,False,gp4.5;ocr,,,Przondovirus,Autographiviridae,RBPGRP_049
+KU666550,3,predicted,"p=0.028, tier1 base 95",0.0,,2,False,,,,Drulisvirus,Autographiviridae,RBPGRP_050
+KX712070,3,predicted,"p=0.007, tier1 base 95",0.0,,2,False,gp4.5;samase,,,Przondovirus,Autographiviridae,RBPGRP_051
+KY385423,3,predicted,"p=0.063, tier1 base 95",0.0,,2,False,,,,Drulisvirus,Autographiviridae,RBPGRP_052
+KY389315,3,predicted,"p=0.014, tier1 base 95",0.0,,3,False,gp4.5;ocr,,,Przondovirus,Autographiviridae,RBPGRP_053
+KY389316,3,predicted,"p=0.011, tier1 base 95",0.0,,3,False,gp4.5;samase,,,Przondovirus,Autographiviridae,RBPGRP_054
+LC413193,3,predicted,"p=0.007, tier1 base 95",0.0,,2,False,gp4.5;ocr,,,Przondovirus,Autographiviridae,RBPGRP_055
+LC413194,3,predicted,"p=0.004, tier1 base 95",0.0,,3,False,gp4.5;samase,,,Przondovirus,Autographiviridae,RBPGRP_056
+LC413195,3,predicted,"p=0.011, tier1 base 95",0.0,,2,False,gp4.5;samase,,,Przondovirus,Autographiviridae,RBPGRP_057
+LR881104,3,predicted,"p=0.016, tier1 base 60",0.0,SCREEN_CAUTION,9,False,tad1,,,unclassified,Myoviridae,RBPGRP_058
+M12a,3,predicted,"p=0.002, tier1 base 70",0.0,SCREEN_CAUTION,1,True,gnarl1,,,Jedunavirus,Myoviridae,RBPGRP_059
+M5a,3,predicted,"p=0.035, tier1 base 60",0.0,SCREEN_CAUTION,2,True,NARP1,KL103,,Mydovirus,Myoviridae,RBPGRP_060
+M5b,3,predicted,"p=0.022, tier1 base 70",0.0,SCREEN_CAUTION,1,True,NARP1,KL37,,Mydovirus,Myoviridae,RBPGRP_061
+MF663761,3,predicted,"p=0.005, tier1 base 85",0.0,,1,False,gnarl1,,,Jedunavirus,Myoviridae,RBPGRP_062
+MG835568,3,predicted,"p=0.011, tier1 base 85",0.0,,2,False,gp4.5,,,Przondovirus,Autographiviridae,RBPGRP_063
+MG972768,3,predicted,"p=0.026, tier1 base 95",0.0,,2,False,tad2_acriia7,,,Drulisvirus,Autographiviridae,RBPGRP_064
+MH844531,3,predicted,"p=0.004, tier1 base 95",0.0,,1,False,stp,,,Webervirus,Drexlerviridae,RBPGRP_065
+MK170446,3,predicted,"p=0.004, tier1 base 90",0.0,,1,False,stp,,,Webervirus,Drexlerviridae,RBPGRP_066
+MK203841,3,predicted,"p=0.022, tier1 base 95",0.0,,3,False,gp4.5;samase,,,Przondovirus,Autographiviridae,RBPGRP_067
+MK380014,3,predicted,"p=0.024, tier1 base 100",0.0,,2,False,ocr,,,unclassified,Autographiviridae,RBPGRP_068
+MK380015,3,predicted,"p=0.018, tier1 base 100",0.0,,3,False,gp4.5;samase,,,Przondovirus,Autographiviridae,RBPGRP_069
+MK380016,3,predicted,"p=0.017, tier1 base 100",0.0,,3,False,gp4.5;samase,,,Przondovirus,Autographiviridae,RBPGRP_070
+MK903728,3,predicted,"p=0.008, tier1 base 95",0.0,,3,False,gp4.5;ocr,,,Przondovirus,Autographiviridae,RBPGRP_071
+MN176573,3,predicted,"p=0.008, tier1 base 65",0.0,SCREEN_CAUTION,2,False,,,,Drulisvirus,Autographiviridae,RBPGRP_072
+MN380459,3,predicted,"p=0.053, tier1 base 65",0.0,SCREEN_CAUTION,2,False,,,,Drulisvirus,Autographiviridae,RBPGRP_073
+MN794000,3,predicted,"p=0.006, tier1 base 95",0.0,,2,False,,,,Drulisvirus,Autographiviridae,RBPGRP_074
+MN794001,3,predicted,"p=0.003, tier1 base 95",0.0,,2,False,,,,Drulisvirus,Autographiviridae,RBPGRP_075
+MN794002,3,predicted,"p=0.003, tier1 base 95",0.0,,2,False,,,,Drulisvirus,Autographiviridae,RBPGRP_076
+MN794003,3,predicted,"p=0.007, tier1 base 95",0.0,,2,False,,,,Drulisvirus,Autographiviridae,RBPGRP_077
+MT178275,3,predicted,"p=0.067, tier1 base 85",0.0,,1,False,NARP1,,,Mydovirus,Myoviridae,RBPGRP_078
+MT197175,3,predicted,"p=0.009, tier1 base 95",0.0,,3,False,,,,Drulisvirus,Autographiviridae,RBPGRP_079
+MT197176,3,predicted,"p=0.015, tier1 base 95",0.0,,3,False,,,,Drulisvirus,Autographiviridae,RBPGRP_080
+MT682065,3,predicted,"p=0.021, tier1 base 75",0.0,SCREEN_CAUTION,3,False,,,,Drulisvirus,Autographiviridae,RBPGRP_081
+MT939252,3,predicted,"p=0.032, tier1 base 85",0.0,,2,False,,,,Drulisvirus,Autographiviridae,RBPGRP_082
+MT939253,3,predicted,"p=0.056, tier1 base 90",0.0,,1,False,NARP1,,,Mydovirus,Myoviridae,RBPGRP_083
+MT966872,3,predicted,"p=0.014, tier1 base 95",0.0,,2,False,gp4.5;ocr,,,Przondovirus,Autographiviridae,RBPGRP_084
+MW394388,3,predicted,"p=0.015, tier1 base 65",0.0,SCREEN_CAUTION,2,False,gnarl1,,,,Schitoviridae,RBPGRP_085
+MW394389,3,predicted,"p=0.032, tier1 base 95",0.0,,2,False,,,,unclassified,Autographiviridae,RBPGRP_086
+MW394390,3,predicted,"p=0.051, tier1 base 0",0.0,INTEGRASE;SCREEN_EXCLUDE,1,False,NARP1;atd1;gad2,,,unclassified,Myoviridae,RBPGRP_087
+MW394391,3,predicted,"p=0.022, tier1 base 75",0.0,SCREEN_CAUTION,16,False,NARP1,,,unclassified,unclassified,RBPGRP_088
+MW655991,3,predicted,"p=0.006, tier1 base 95",0.0,,1,False,stp,,,Webervirus,Drexlerviridae,RBPGRP_089
+MW672037,3,predicted,"p=0.010, tier1 base 95",0.0,,1,False,stp,,,Webervirus,Drexlerviridae,RBPGRP_090
+MZ208805,3,predicted,"p=0.021, tier1 base 90",0.0,,2,False,,,,Drulisvirus,Autographiviridae,RBPGRP_091
+NC_013647,3,predicted,"p=0.022, tier1 base 95",0.0,,3,False,gp4.5;samase,,,Przondovirus,Autographiviridae,RBPGRP_092
+NC_013649,3,predicted,"p=0.027, tier1 base 95",0.0,,2,False,,,,Drulisvirus,Autographiviridae,RBPGRP_093

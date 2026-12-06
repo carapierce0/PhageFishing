@@ -1,0 +1,16 @@
+phage_gene,antidefense_category,confidence
+ocr,anti-restriction,strong
+gp4.5,anti-restriction,strong
+stp,anti-restriction,strong
+acb1,anti-BREX,strong
+acb2,anti-BREX,strong
+gad2,anti-Gabija,strong
+lar,anti-Gabija,
+acriia7,anti-CRISPR,strong
+tad1,anti-Retron,
+tad2,anti-Retron,
+NARP1,unknown,
+NARP2,unknown,
+gnar1,unknown,
+asmase,unknown,
+alt,unknown,

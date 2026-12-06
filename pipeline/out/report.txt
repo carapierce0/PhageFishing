@@ -1,0 +1,88 @@
+========================================================================
+PhageFishing report: KLEB11
+========================================================================
+
+  K locus         KL68  (Capsule null, Typeable)
+  O locus         OL5
+  capsule         no
+  defence systems Dnd_ABCDEFGH
+  database strain KLEB11, ANI 100.00%, mash 0.0000  (by mash + fastANI)
+  measured so far 50 interactions: 20 susceptible, 30 resistant
+
+  model coverage  in distribution: this K-locus is in the training set with known positives
+
+  167 phages scored: 52 by tier 2a, 115 by tier 3
+  24 above the threshold of 40
+
+BEST OPTION AT EACH SIZE
+
+  Two and three phage cocktails usually score within a percent of
+  each other, because efficacy saturates after the second phage.
+  The third buys target diversity, not measurable efficacy.
+
+  1 phage   objective 0.668   efficacy 0.80  diversity 0.00   Roth01
+  2 phages  objective 0.865   efficacy 0.92  diversity 0.77   Roth20 + Roth51
+  3 phages  objective 0.842   efficacy 0.96  diversity 0.76   Roth20 + Roth51 + ERR4557155
+
+------------------------------------------------------------------------
+COCKTAIL 1   objective 0.865   efficacy 0.92  defence 1.00  diversity 0.77
+   Roth20          80.0   tier 2a  measured (lysis)
+                          capsule-independent
+                          FLAGGED: SCREEN_CAUTION
+   Roth51          80.0   tier 2a  measured (lysis)
+                          depolymerase, unused here (no capsule)
+                          FLAGGED: SCREEN_CAUTION
+
+   safety (reported, never used to filter or rank):
+     Roth20         score  90.0  screened True   SCREEN_CAUTION
+     Roth51         score  90.0  screened True   SCREEN_CAUTION
+------------------------------------------------------------------------
+COCKTAIL 2   objective 0.865   efficacy 0.92  defence 1.00  diversity 0.77
+   Roth26          80.0   tier 2a  measured (lysis)
+                          depolymerase, unused here (no capsule)
+                          FLAGGED: SCREEN_CAUTION
+   Roth78          80.0   tier 2a  measured (lysis)
+                          capsule-independent
+                          FLAGGED: SCREEN_CAUTION
+
+   safety (reported, never used to filter or rank):
+     Roth26         score  90.0  screened True   SCREEN_CAUTION
+     Roth78         score  90.0  screened True   SCREEN_CAUTION
+------------------------------------------------------------------------
+COCKTAIL 3   objective 0.860   efficacy 0.92  defence 1.00  diversity 0.75
+   Roth34          80.0   tier 2a  measured (lysis)
+                          depolymerase, unused here (no capsule)
+                          FLAGGED: SCREEN_CAUTION
+   Roth41          80.0   tier 2a  measured (lysis)
+                          depolymerase, unused here (no capsule)
+                          FLAGGED: SCREEN_CAUTION
+
+   safety (reported, never used to filter or rank):
+     Roth34         score  90.0  screened True   SCREEN_CAUTION
+     Roth41         score  90.0  screened True   SCREEN_CAUTION
+------------------------------------------------------------------------
+COCKTAIL 4   objective 0.855   efficacy 0.92  defence 1.00  diversity 0.73
+   Roth27          80.0   tier 2a  measured (lysis)
+                          depolymerase, unused here (no capsule)
+                          FLAGGED: SCREEN_CAUTION
+   Roth77          80.0   tier 2a  measured (lysis)
+                          depolymerase, unused here (no capsule)
+                          FLAGGED: SCREEN_CAUTION
+
+   safety (reported, never used to filter or rank):
+     Roth27         score  90.0  screened True   SCREEN_CAUTION
+     Roth77         score  90.0  screened True   SCREEN_CAUTION
+------------------------------------------------------------------------
+COCKTAIL 5   objective 0.842   efficacy 0.89  defence 1.00  diversity 0.75
+   Roth01          80.0   tier 2a  measured (lysis)
+                          depolymerase, unused here (no capsule)
+                          FLAGGED: SCREEN_CAUTION
+   ERR4557155      58.7   tier 3   predicted (p=0.987, tier1 base 80)
+                          capsule-independent
+                          FLAGGED: SCREEN_CAUTION, TEMPERATE
+
+   safety (reported, never used to filter or rank):
+     ERR4557155     score  60.0  screened True   SCREEN_CAUTION, TEMPERATE
+     Roth01         score  90.0  screened True   SCREEN_CAUTION
+------------------------------------------------------------------------
+Every tier starts from the phage's tier 1 screening score, so a phage tier 1 excluded scores 0 whatever the evidence for it. Tier 3 then takes a -20 handicap, which keeps measured evidence above predicted; a measured phage can still fall below a prediction when its own result was no-lysis or its depolymerase band penalised it. Read the evidence column. Scores order phages for THIS isolate only.

@@ -1,0 +1,184 @@
+[
+ {
+  "rank": 1,
+  "members": [
+   "Roth20",
+   "Roth51"
+  ],
+  "objective": 0.8653600000000001,
+  "efficacy": 0.9226666666666667,
+  "defence": 1.0,
+  "diversity": 0.7666666666666667,
+  "flags": [
+   "SCREEN_CAUTION"
+  ],
+  "safety": [
+   {
+    "phage_id": "Roth20",
+    "safety_score": 90.0,
+    "flags": [
+     "SCREEN_CAUTION"
+    ],
+    "screened": true
+   },
+   {
+    "phage_id": "Roth51",
+    "safety_score": 90.0,
+    "flags": [
+     "SCREEN_CAUTION"
+    ],
+    "screened": true
+   }
+  ],
+  "reasons": [
+   "Roth20: score 80; capsule-independent; FLAGGED: SCREEN_CAUTION",
+   "Roth51: score 80; depolymerase, unused here (no capsule); 77% orthogonal to the above; FLAGGED: SCREEN_CAUTION"
+  ]
+ },
+ {
+  "rank": 2,
+  "members": [
+   "Roth26",
+   "Roth78"
+  ],
+  "objective": 0.8653600000000001,
+  "efficacy": 0.9226666666666667,
+  "defence": 1.0,
+  "diversity": 0.7666666666666667,
+  "flags": [
+   "SCREEN_CAUTION"
+  ],
+  "safety": [
+   {
+    "phage_id": "Roth26",
+    "safety_score": 90.0,
+    "flags": [
+     "SCREEN_CAUTION"
+    ],
+    "screened": true
+   },
+   {
+    "phage_id": "Roth78",
+    "safety_score": 90.0,
+    "flags": [
+     "SCREEN_CAUTION"
+    ],
+    "screened": true
+   }
+  ],
+  "reasons": [
+   "Roth26: score 80; depolymerase, unused here (no capsule); FLAGGED: SCREEN_CAUTION",
+   "Roth78: score 80; capsule-independent; 77% orthogonal to the above; FLAGGED: SCREEN_CAUTION"
+  ]
+ },
+ {
+  "rank": 3,
+  "members": [
+   "Roth34",
+   "Roth41"
+  ],
+  "objective": 0.8602000000000001,
+  "efficacy": 0.92,
+  "defence": 1.0,
+  "diversity": 0.75,
+  "flags": [
+   "SCREEN_CAUTION"
+  ],
+  "safety": [
+   {
+    "phage_id": "Roth34",
+    "safety_score": 90.0,
+    "flags": [
+     "SCREEN_CAUTION"
+    ],
+    "screened": true
+   },
+   {
+    "phage_id": "Roth41",
+    "safety_score": 90.0,
+    "flags": [
+     "SCREEN_CAUTION"
+    ],
+    "screened": true
+   }
+  ],
+  "reasons": [
+   "Roth34: score 80; depolymerase, unused here (no capsule); FLAGGED: SCREEN_CAUTION",
+   "Roth41: score 80; depolymerase, unused here (no capsule); 75% orthogonal to the above; FLAGGED: SCREEN_CAUTION"
+  ]
+ },
+ {
+  "rank": 4,
+  "members": [
+   "Roth27",
+   "Roth77"
+  ],
+  "objective": 0.85504,
+  "efficacy": 0.9173333333333333,
+  "defence": 1.0,
+  "diversity": 0.7333333333333334,
+  "flags": [
+   "SCREEN_CAUTION"
+  ],
+  "safety": [
+   {
+    "phage_id": "Roth27",
+    "safety_score": 90.0,
+    "flags": [
+     "SCREEN_CAUTION"
+    ],
+    "screened": true
+   },
+   {
+    "phage_id": "Roth77",
+    "safety_score": 90.0,
+    "flags": [
+     "SCREEN_CAUTION"
+    ],
+    "screened": true
+   }
+  ],
+  "reasons": [
+   "Roth27: score 80; depolymerase, unused here (no capsule); FLAGGED: SCREEN_CAUTION",
+   "Roth77: score 80; depolymerase, unused here (no capsule); 73% orthogonal to the above; FLAGGED: SCREEN_CAUTION"
+  ]
+ },
+ {
+  "rank": 5,
+  "members": [
+   "Roth01",
+   "ERR4557155"
+  ],
+  "objective": 0.8423080000000001,
+  "efficacy": 0.88805,
+  "defence": 1.0,
+  "diversity": 0.75,
+  "flags": [
+   "SCREEN_CAUTION",
+   "TEMPERATE"
+  ],
+  "safety": [
+   {
+    "phage_id": "ERR4557155",
+    "safety_score": 60.0,
+    "flags": [
+     "SCREEN_CAUTION",
+     "TEMPERATE"
+    ],
+    "screened": true
+   },
+   {
+    "phage_id": "Roth01",
+    "safety_score": 90.0,
+    "flags": [
+     "SCREEN_CAUTION"
+    ],
+    "screened": true
+   }
+  ],
+  "reasons": [
+   "Roth01: score 80; depolymerase, unused here (no capsule); FLAGGED: SCREEN_CAUTION",
+   "ERR4557155: score 59; capsule-independent; 75% orthogonal to the above; FLAGGED: SCREEN_CAUTION, TEMPERATE"
+  ]
+ }
+]
