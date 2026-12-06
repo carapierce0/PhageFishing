@@ -18,30 +18,33 @@ It runs either from the command line or through a browser UI.
 ## Folder layout
 
 ```
-pipeline/                     the model
-  scripts/
-    run_pipeline.py             entry point, runs the four steps in order
-    score_phages.py             picks the tier per pair, writes one score per phage
-    _tier2_common.py            shared loading of phages, strains, interactions
-    _catalogs.py                defence / anti-defence vocabulary
-    host_profile/               step 1: which strain is this, what defences
-    2A_scoring/                 tier 2a, KlebPhaCol measured lysis
-    2B_scoring/                 tier 2b, Valencia measured lysis
-    tier3_model/                tier 3 predictor, weights and stored embeddings
-    formulator/                 cocktail.py, builds and ranks the cocktails
-  databases/
-    strains/                    272 strains, metadata, mash sketch, genomes
-    phages/                     167 phages, metadata and ESM-2 embeddings
-    interactions/               10,150 measured phage-strain outcomes
-    catalogs/                   defence and anti-defence gene catalogs
-  out/                          a finished reference run, replayed by the UI
+app/                            the runnable tool
+  pipeline/                       the model
+    scripts/
+      run_pipeline.py               entry point, runs the four steps in order
+      score_phages.py               picks the tier per pair, one score per phage
+      _tier2_common.py              shared loading of phages, strains, interactions
+      _catalogs.py                  defence / anti-defence vocabulary
+      host_profile/                 step 1: which strain is this, what defences
+      2A_scoring/                   tier 2a, KlebPhaCol measured lysis
+      2B_scoring/                   tier 2b, Valencia measured lysis
+      tier3_model/                  tier 3 predictor, weights and embeddings
+      formulator/                   cocktail.py, builds and ranks the cocktails
+    databases/
+      strains/                      272 strains, metadata, mash sketch, genomes
+      phages/                       167 phages, metadata and ESM-2 embeddings
+      interactions/                 10,150 measured phage-strain outcomes
+      catalogs/                     defence and anti-defence gene catalogs
+    out/                          a finished reference run, replayed by the UI
+  ui/
+    server/                     FastAPI wrapper that runs the pipeline (port 8000)
+    web/                        React + TypeScript + Vite front end (port 5180)
 
-ui/
-  server/                     FastAPI wrapper that runs the pipeline (port 8000)
-  web/                        React + TypeScript + Vite front end (port 5180)
+exploration/                  earlier group work: notebooks, source tables,
+                              reference datasets. Not used by the tool.
 ```
 
-The repository is self-contained. The server finds `pipeline/` next to `ui/`,
+The repository is self-contained. The server finds `pipeline/` next to `ui/` inside `app/`,
 so the checkout can live anywhere.
 
 ## Requirements
@@ -69,17 +72,17 @@ the fly, which needs torch and fair-esm.
 
 ```bash
 # 1. server
-python3 -m pip install -r ui/server/requirements.txt
+python3 -m pip install -r app/ui/server/requirements.txt
 
 # 2. front end
-cd ui/web && npm install && cd ../..
+cd app/ui/web && npm install && cd ../../..
 
 # 3. pipeline and its external tools
 conda create -n phagefishing python=3.10
 conda activate phagefishing
 conda install -c bioconda kaptive pyrodigal defense-finder mash fastani
 kaptive db install kpsc_k
-python3 -m pip install -r pipeline/requirements.txt
+python3 -m pip install -r app/pipeline/requirements.txt
 
 # optional, only for isolates not already in the database
 pip install torch fair-esm
@@ -100,21 +103,21 @@ PHAGEFISHING_PRODUCT=/path/to/pipeline        # a pipeline folder elsewhere
 Two terminals:
 
 ```bash
-cd ui/server && ./run.sh                    # http://127.0.0.1:8000
+cd app/ui/server && ./run.sh                    # http://127.0.0.1:8000
 ```
 
 ```bash
-cd ui/web && npm run dev -- --port 5180     # http://localhost:5180
+cd app/ui/web && npm run dev -- --port 5180     # http://localhost:5180
 ```
 
-Open http://localhost:5180. **Open the stored run** replays `pipeline/out/`
+Open http://localhost:5180. **Open the stored run** replays `app/pipeline/out/`
 and needs only install steps 1 and 2, no external tools.
 `GET /api/health` lists which tools were found.
 
 ### Command line
 
 ```bash
-cd pipeline/scripts
+cd app/pipeline/scripts
 python3 run_pipeline.py ../databases/strains/genomes/KLEB11.fasta -o out/
 ```
 
